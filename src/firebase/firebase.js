@@ -9,13 +9,12 @@ getFirestore
 } from "firebase/firestore";
 
 const firebaseConfig = {
-      apiKey: "AIzaSyBfZ0BmMA4UDwX86jfcaEfuTkuxH7BdI0w",
-  authDomain: "road-safety-10140.firebaseapp.com",
-  projectId: "road-safety-10140",
-  storageBucket: "road-safety-10140.firebasestorage.app",
-  messagingSenderId: "945030062672",
-  appId: "1:945030062672:web:727b14ef1ff99b1069e755",
-  measurementId: "G-FT28LKNJT5"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
 };
 
 const app=initializeApp(firebaseConfig);
