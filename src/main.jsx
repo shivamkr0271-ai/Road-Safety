@@ -9,5 +9,9 @@ ReactDOM.createRoot(document.getElementById("root")).render(
     <AuthProvider>
       <App />
     </AuthProvider>
+
+ReactDOM.createRoot(document.getElementById("root")).render(
+  <React.StrictMode>
+    <App />
   </React.StrictMode>
 );
